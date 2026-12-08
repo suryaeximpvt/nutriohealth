@@ -178,6 +178,8 @@ const Workout = () => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
             >
+              <h1 className="mb-4 text-xl font-bold text-foreground">Workouts & activity tracking</h1>
+
               {/* Weekly Goal Card */}
               <motion.div
                 initial={{ opacity: 0, y: 10 }}
@@ -298,7 +300,7 @@ const Workout = () => {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                   </svg>
                 </button>
-                <h2 className="text-xl font-bold text-foreground">Workout History</h2>
+                <h1 className="text-xl font-bold text-foreground">Workout History</h1>
               </div>
 
               {workouts.length === 0 ? (

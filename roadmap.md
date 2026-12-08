@@ -1,5 +1,11 @@
 # Roadmap
 
+## Approved SEO remediation
+- [x] Add clear Home and Workout page headings without changing app flows
+- [x] Remove unsupported Shop aggregate-rating markup
+- [ ] Domain-related scanner findings: blocked by scanner targeting the old Lovable address; preserve verified heyvellyn.com setup, and set heyvellyn.com as Primary in Domains before rechecking
+- [x] Verify signed-in preview headings and rendered Shop JSON-LD; clean build and no runtime errors; record two completed findings without publishing
+
 ## Payments (complete)
 - [x] Enable Stripe payments (test environment)
 - [x] Create Vellyn Premium product + £5.99/month price

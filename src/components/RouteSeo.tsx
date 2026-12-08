@@ -27,11 +27,6 @@ const shopJsonLd = {
         availability: "https://schema.org/InStock",
         url: `${SITE_URL}/shop`,
       },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: product.rating,
-        reviewCount: product.reviews,
-      },
     },
   })),
 };

@@ -30,7 +30,7 @@ export const WorkoutSubcategoryView = ({
         </button>
         <div className="flex items-center gap-3">
           <span className="text-2xl">{category.icon}</span>
-          <h2 className="text-xl font-bold text-foreground">{category.name}</h2>
+          <h1 className="text-xl font-bold text-foreground">{category.name}</h1>
         </div>
       </div>
 
@@ -38,12 +38,12 @@ export const WorkoutSubcategoryView = ({
       <div className="space-y-6">
         {category.subcategories.map((subcategory) => (
           <div key={subcategory.id}>
-            <h3 className="font-semibold text-foreground mb-3 flex items-center gap-2">
+            <h2 className="font-semibold text-foreground mb-3 flex items-center gap-2">
               {subcategory.name}
               <span className="text-sm font-normal text-muted-foreground">
                 ({subcategory.workouts.length} workouts)
               </span>
-            </h3>
+            </h2>
             <div className="space-y-3">
               {subcategory.workouts.map((workout, index) => (
                 <WorkoutCard

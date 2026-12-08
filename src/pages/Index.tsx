@@ -320,6 +320,8 @@ return (
       <div className="container max-w-lg mx-auto px-4">
         <AppHeader userName={userName} />
 
+        <h1 className="mb-4 text-xl font-bold text-foreground">Food diary & nutrition coaching</h1>
+
         {/* Today's mode — asked first when the app opens */}
         <div className="mb-4">
           <LifestyleModeCard delay={0.05} />

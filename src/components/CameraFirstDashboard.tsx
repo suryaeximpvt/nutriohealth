@@ -133,7 +133,7 @@ export const CameraFirstDashboard = ({
         )}
         <div className="capture-scrim absolute inset-0" />
         <div className="absolute inset-x-0 bottom-0 p-5">
-          <h1 className="text-2xl font-bold text-white">Snap what you ate</h1>
+          <h2 className="text-2xl font-bold text-primary-foreground">Snap what you ate</h2>
           <p className="mt-1 max-w-xs text-sm text-white/90">One photo is enough to get started.</p>
           <Button
             onClick={onSnap}
