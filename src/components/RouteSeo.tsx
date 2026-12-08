@@ -35,6 +35,10 @@ const META: Record<
   string,
   { title: string; description: string; jsonLd?: Record<string, unknown> }
 > = {
+  "/about": {
+    title: `About | ${SITE_TITLE}`,
+    description: "Learn how Vellyn uses photo and voice food logging to understand your eating habits and offer personalised wellness and nutrition guidance.",
+  },
   "/": {
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,

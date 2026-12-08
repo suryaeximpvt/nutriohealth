@@ -1,5 +1,11 @@
 # Roadmap
 
+## Public About page
+- [x] Add /about with accurate photo, voice and wellness guidance information
+- [x] Link directly to the existing sign-up form and preserve dashboard flows
+- [x] Add existing route metadata and sitemap entry
+- [x] Verify public mobile/desktop page and sign-up navigation; clean preview build, no runtime errors, not published
+
 ## Approved SEO remediation
 - [x] Add clear Home and Workout page headings without changing app flows
 - [x] Remove unsupported Shop aggregate-rating markup

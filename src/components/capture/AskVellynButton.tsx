@@ -1,7 +1,7 @@
 import { useLocation, useNavigate } from "react-router-dom";
 import { MessageCircleHeart } from "lucide-react";
 
-const HIDDEN_ON = ["/auth", "/onboarding", "/ask-ai", "/.lovable/oauth/consent"];
+const HIDDEN_ON = ["/auth", "/about", "/onboarding", "/ask-ai", "/.lovable/oauth/consent"];
 
 /** Persistent Ask Vellyn access from anywhere in the app. */
 export const AskVellynButton = () => {

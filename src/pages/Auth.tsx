@@ -14,7 +14,7 @@ import { recordInitialConsent } from "@/hooks/useConsent";
 import { HEALTH_CONSENT_SUMMARY } from "@/lib/legal";
 
 const Auth = () => {
-  const [isLogin, setIsLogin] = useState(true);
+  const [isLogin, setIsLogin] = useState(() => new URLSearchParams(window.location.search).get("mode") !== "signup");
   const [isForgot, setIsForgot] = useState(false);
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
